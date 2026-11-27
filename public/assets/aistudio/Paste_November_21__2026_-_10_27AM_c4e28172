@@ -1,0 +1,1337 @@
+# COMPLETE WEBSITE DEVELOPMENT & REDESIGN PROMPT — PREMIUM 3D ROYAL WEDDING INVITATION
+
+## PROJECT: AMAN & NITU — LUXURY 3D WEDDING INVITATION WEBSITE
+
+I want you to build and refine a complete, premium, cinematic, interactive 3D wedding invitation website for Aman & Nitu.
+
+This is not a basic wedding landing page or a normal 2D website.
+
+I want a visually stunning, luxurious, realistic 3D Indian royal wedding invitation experience that closely follows the visual design, section order, animations, transitions, scrolling experience, and overall presentation of the reference website and screen recording I have shared.
+
+The entire website should feel like a premium digital wedding invitation film combined with an interactive royal wedding experience.
+
+The most important upgrade is that the website must look genuinely three-dimensional, with realistic materials, depth, lighting, shadows, physical-looking objects, beautiful environments, and cinematic animations.
+
+Every wedding function must also have its own separate, beautiful, realistic, function-related 3D photograph.
+
+---
+
+# MOST IMPORTANT INSTRUCTIONS
+
+Before writing or changing any code:
+
+1. Carefully study the reference website:
+
+https://www.itsbalcony.com/invite/shahi-patra-1d92be
+
+2. Study the screen recording I uploaded. Treat the recording as the primary visual reference for the website's design and behavior.
+
+3. Understand the complete sequence of sections, their proportions, colors, typography, illustrations, decorative elements, animations, transitions, and scrolling behavior.
+
+4. Recreate the same overall experience as closely as possible, but use the new wedding information, original replacement assets, and SomayDesign branding.
+
+5. Do not create a generic wedding template.
+
+6. Do not replace the reference's distinctive design with ordinary website components, flat cards, basic rounded rectangles, or generic illustrations.
+
+7. The website must have a consistent premium 3D appearance from the opening screen to the final footer.
+
+8. Do not stop after creating a homepage or static mockup. Build the complete, functional, responsive website.
+
+9. Every section must be visually complete. Do not leave empty sections, broken images, generic placeholders, or unfinished animations.
+
+10. If an exact original reference asset is unavailable, create or source a suitable original replacement that matches its visual style, composition, and placement.
+
+11. Do not add an RSVP section anywhere in the website.
+
+12. Do not change the wedding information, event names, event timings, event order, or venue assignments.
+
+---
+
+# 1. WEDDING INFORMATION
+
+Use the following information throughout the website.
+
+### Couple Details
+
+- Groom: Aman
+- Bride: Nitu
+- Wedding Date: 14 December 2026
+- Wedding Location: Khargone, Madhya Pradesh, India
+
+### Groom's Family
+
+Son of:
+
+- Mr. Rajesh Sharma
+- Mrs. Sunita Sharma
+
+### Bride's Family
+
+Daughter of:
+
+- Mr. Amit Verma
+- Mrs. Neha Verma
+
+IMPORTANT: The parents' names above are temporary fictional demo placeholders. Keep them editable so I can replace them later without modifying the entire website.
+
+### Wedding Venues
+
+**Venue 1 — Prahlad Homes**
+
+Janki Nagar, Khargone, Madhya Pradesh, India.
+
+**Venue 2 — Krishna Resort**
+
+Sanawad Road, Khargone, Madhya Pradesh, India.
+
+### Venue Assignment
+
+- All functions before Ashirwad Samaroh will take place at Prahlad Homes.
+- Ashirwad Samaroh will take place at Krishna Resort.
+
+Do not interchange these venues.
+
+### Language
+
+The entire invitation website must be in English.
+
+Use elegant, premium, readable English typography.
+
+Do not use Hindi text except where a traditional Sanskrit devotional phrase is specifically required.
+
+---
+
+# 2. OVERALL DESIGN DIRECTION — PREMIUM REALISTIC 3D
+
+The website should look like a luxurious Indian royal wedding invitation inspired by traditional royal Indian wedding stationery and the Shahi Patra reference.
+
+However, I want the overall presentation upgraded into a premium 3D visual experience.
+
+## Color Palette
+
+Use a consistent royal color palette:
+
+- Deep royal burgundy
+- Dark wine red
+- Warm ivory
+- Antique gold
+- Muted blush pink
+- Traditional floral green
+- Soft beige and parchment shades
+
+Suggested colors:
+
+- Burgundy: #5B1025
+- Deep Wine: #3A0718
+- Ivory: #F7EEDC
+- Antique Gold: #C69A45
+- Soft Gold: #E2C58B
+- Floral Pink: #D98D9B
+- Sage Green: #71845B
+
+## 3D Materials and Textures
+
+Use realistic materials throughout the website:
+
+- Embossed gold metal.
+- Textured ivory paper.
+- Deep burgundy velvet.
+- Detailed floral petals.
+- Realistic marble.
+- Polished wood.
+- Antique metallic ornaments.
+- Soft fabric textures.
+- Glass reflections.
+- Realistic water reflections.
+
+Gold must look like actual metallic gold, not flat yellow.
+
+Paper must look like physical paper with visible texture, thickness, and natural edges.
+
+## 3D Lighting
+
+Use:
+
+- Warm cinematic lighting.
+- Soft ambient lighting.
+- Realistic contact shadows.
+- Ambient occlusion.
+- Natural highlights.
+- Depth and perspective.
+- Soft reflections.
+- Atmospheric depth.
+
+## Typography
+
+Use a combination of:
+
+- Elegant serif fonts for couple names and main headings.
+- Traditional decorative serif fonts for invitation titles.
+- Clean readable fonts for event details.
+- Fine italic typography for emotional quotes.
+
+Couple names should be prominent and beautifully styled.
+
+---
+
+# 3. COMPLETE WEBSITE FLOW AND SECTION-BY-SECTION DESIGN
+
+Follow this exact sequence.
+
+## SECTION 01 — ROYAL 3D OPENING INVITATION CARD
+
+This is the first screen visitors should see when opening the website.
+
+### Visual Design
+
+Create a full-screen royal burgundy opening scene.
+
+Include:
+
+- Deep burgundy velvet-like background.
+- Symmetrical floral ornaments on the left and right.
+- Raised metallic gold decorative details.
+- A large central ivory invitation card.
+- Traditional 3D Ganesh artwork at the top.
+- Embossed ornamental borders.
+- Realistic paper texture.
+- Soft natural shadows.
+- Realistic card thickness.
+
+The invitation card should look like a real luxury wedding invitation placed in front of the visitor.
+
+### Text on the Card
+
+At the top:
+
+"॥ श्री गणेशाय नमः ॥"
+
+Main text:
+
+"We cordially invite you to grace the auspicious occasion of the marriage of"
+
+Below it:
+
+**AMAN & NITU**
+
+Add a short elegant invitation message.
+
+At the bottom, add a burgundy button:
+
+**TAP TO OPEN**
+
+### 3D Animation
+
+- The page should load with a smooth cinematic entrance.
+- Floral decorations should appear subtly.
+- The card should have realistic depth.
+- Add gentle lighting and shadows.
+- When the visitor taps the button, the invitation should open with a realistic 3D unfolding or opening-card animation.
+- Use perspective, rotation, and natural movement.
+- Reveal the next scene smoothly.
+
+Do not use a simple fade-in transition.
+
+The interaction must work on mobile touchscreens.
+
+---
+
+## SECTION 02 — ROYAL 3D COUPLE INTRODUCTION
+
+After opening the invitation card, transition into a beautiful royal wedding environment.
+
+### 3D Background Environment
+
+Create a cinematic Indian royal palace garden.
+
+Include:
+
+- Detailed royal palace architecture.
+- Beautiful Mughal/Rajasthani-inspired arches.
+- Grand pillars.
+- Landscaped gardens.
+- Decorative water pool or fountain.
+- Traditional wedding mandap.
+- Detailed floral arrangements.
+- Warm golden sunset lighting.
+- Realistic marble flooring.
+- Atmospheric depth.
+
+The background should feel like a premium 3D environment, not a flat illustration.
+
+### Couple Introduction
+
+Display:
+
+**AMAN**
+
+&
+
+**NITU**
+
+Add:
+
+"Together with their families"
+
+Use elegant serif typography.
+
+### Animation
+
+- Couple names appear with smooth cinematic animation.
+- Background should have subtle camera movement.
+- Decorative flowers move gently.
+- Lighting should feel warm and realistic.
+- Keep the names clear and readable.
+
+---
+
+## SECTION 03 — REALISTIC 3D GROOM AND BRIDE FAMILY SCROLLS
+
+Recreate the hanging royal scroll design shown in the reference recording.
+
+### Visual Design
+
+Use an ivory parchment background with delicate traditional floral patterns.
+
+Create two separate physical-looking hanging scrolls:
+
+1. Groom's family scroll.
+2. Bride's family scroll.
+
+Each scroll must include:
+
+- Realistic rolled parchment.
+- Cylindrical gold or wooden rods.
+- Metallic end caps.
+- Detailed paper texture.
+- Rolled edges.
+- Realistic shadows.
+- Natural depth and perspective.
+
+### Animation
+
+As the visitor scrolls down:
+
+- Scrolls should physically unroll vertically.
+- The parchment should reveal gradually.
+- The top and bottom rods should remain visually attached.
+- Text should appear naturally on the parchment.
+- Use realistic 3D unfolding effects.
+
+Do not make them ordinary flat rectangular cards.
+
+### Groom's Scroll Content
+
+**KUMAR AMAN SHARMA**
+
+Son of
+
+Mr. Rajesh Sharma
+
+&
+
+Mrs. Sunita Sharma
+
+### Bride's Scroll Content
+
+**NITU VERMA**
+
+Daughter of
+
+Mr. Amit Verma
+
+&
+
+Mrs. Neha Verma
+
+Keep these names editable.
+
+On mobile, stack the scrolls vertically while retaining their royal 3D appearance.
+
+---
+
+## SECTION 04 — 3D WEDDING DATE REVEAL
+
+Create a beautiful wedding date reveal section inspired by the reference video.
+
+### Background
+
+- Warm ivory parchment.
+- Delicate 3D floral patterns.
+- Traditional Indian decorative elements.
+- Symmetrical ornamental borders.
+
+### Main Design
+
+Create a raised decorative date panel with embossed antique-gold typography.
+
+Display:
+
+**14 | DEC | 2026**
+
+Add a button:
+
+**REVEAL THE DATE**
+
+### 3D Animation
+
+When the visitor clicks Reveal the Date:
+
+- The date should animate into view.
+- Use a rolling, unfolding, or rotating 3D date-reveal effect.
+- Two beautifully decorated realistic 3D elephants should appear on either side.
+- Elephants should release or shower small flower petals.
+- Add floating floral petals and subtle decorative animation.
+
+The reveal should feel magical and premium.
+
+---
+
+## SECTION 05 — ROYAL 3D WEDDING CELEBRATION SCENE
+
+Create a beautiful immersive 3D Indian royal palace or wedding mandap scene.
+
+Include:
+
+- Traditional Indian palace architecture.
+- Royal arches.
+- Detailed pillars.
+- Beautifully decorated mandap.
+- Floral arrangements.
+- Decorative water features.
+- Warm golden lighting.
+- Traditional floral motifs.
+- Realistic shadows and depth.
+
+Use a full-width cinematic composition.
+
+Add:
+
+**THE WEDDING CELEBRATION**
+
+"Two hearts, one beautiful journey, and a lifetime of togetherness."
+
+Do not make this section look like a normal website banner.
+
+---
+
+## SECTION 06 — REALISTIC 3D SWINGING PHOTO GALLERY
+
+Create a premium gallery inspired by the framed hanging photographs shown in the recording.
+
+### Visual Design
+
+- Ivory background.
+- Decorative horizontal hanging string or ornamental rod.
+- Three to four separate photo frames.
+- Realistic physical frame thickness.
+- Burgundy or antique-gold borders.
+- Glass reflections.
+- Natural shadows.
+- 3D depth and perspective.
+
+### Gallery Interaction
+
+Visitors should be able to:
+
+- Swipe left and right on mobile.
+- Drag between images.
+- Use navigation arrows on desktop.
+- View photographs smoothly.
+
+### Animation
+
+When the visitor changes photographs:
+
+- Frames should swing naturally.
+- The frame should tilt gently.
+- The next frame should slide into position.
+- The frame should settle with realistic movement.
+
+Do not use a plain image grid.
+
+### Images
+
+Use replaceable demo wedding photographs.
+
+Do not invent actual photographs of Aman and Nitu.
+
+Create a central configuration so I can replace the gallery images later.
+
+---
+
+# SECTION 07 — WEDDING FUNCTIONS / PREMIUM 3D EVENT TIMELINE
+
+THIS IS ONE OF THE MOST IMPORTANT SECTIONS OF THE WEBSITE.
+
+I want this section to look like a beautiful collection of individual luxury wedding invitation cards, each with its own stunning function-related 3D photograph.
+
+**Every single wedding function must have its own separate, high-quality, realistic 3D image directly above its event name.**
+
+Do not create plain text cards.
+
+Do not use generic icons instead of photographs.
+
+Do not reuse the same image for multiple events.
+
+## A. Overall Event Section Design
+
+Use a rich royal burgundy background.
+
+Create beautiful ivory and parchment-style physical invitation cards.
+
+Each event card must have:
+
+1. A large function-related photograph at the top.
+2. Event name below the photograph.
+3. Date and day.
+4. Function timing.
+5. Venue name.
+6. Venue address.
+7. A small location icon or View Location link.
+
+### Image Proportions
+
+- Image should occupy approximately 60–65% of each card.
+- Use consistent landscape image dimensions.
+- Recommended image ratio: 4:3.
+- Keep the main subject clearly visible.
+- Use elegant gold or burgundy image frames.
+- Add realistic shadows and subtle 3D depth.
+
+The image should be the main visual focus.
+
+### Event Card Appearance
+
+Each card should look like a physical premium wedding invitation.
+
+Use:
+
+- Raised ivory card surfaces.
+- Embossed antique-gold borders.
+- Realistic paper texture.
+- Detailed 3D ornaments.
+- Soft contact shadows.
+- Beautifully styled typography.
+- Subtle perspective.
+
+## B. INDIVIDUAL 3D PHOTOGRAPHS FOR ALL 11 FUNCTIONS
+
+Generate or source a separate, high-quality, photorealistic 3D visual for each event.
+
+Each visual must directly represent the specific ceremony.
+
+### EVENT 01 — GANESH PUJAN
+
+Image concept:
+
+A beautiful realistic 3D Lord Ganesha idol, traditional puja thali, marigold flowers, brass diyas, incense, and a luxurious traditional Indian puja setup.
+
+The image should feel peaceful, devotional, and elegant.
+
+### EVENT 02 — MEHENDI
+
+Image concept:
+
+A beautiful Indian Mehendi ceremony showing intricately decorated henna hands, fresh flowers, traditional cushions, elegant seating, and luxurious wedding decorations.
+
+Use rich green, blush pink, and warm floral tones.
+
+### EVENT 03 — SAKDI RAKHI
+
+Image concept:
+
+A traditional Indian family ceremony setup with a beautifully decorated ceremonial thali, traditional fabrics, flowers, and family celebration elements.
+
+Do not assume a specific ritual beyond the supplied event name.
+
+### EVENT 04 — KARNIPATA HALDI
+
+Image concept:
+
+A vibrant traditional Indian Haldi ceremony with turmeric bowls, marigold flowers, yellow floral canopy, decorative brass vessels, and traditional wedding elements.
+
+Use warm yellow and golden colors.
+
+### EVENT 05 — BHAT
+
+Image concept:
+
+A beautiful traditional Indian family wedding ritual with relatives wearing elegant ethnic outfits, a decorated ceremonial thali, and a warm family celebration atmosphere.
+
+### EVENT 06 — TILAK SAMAROH
+
+Image concept:
+
+A traditional Indian Tilak ceremony with a beautifully decorated tilak thali, kumkum, rice, flowers, and royal ceremonial decorations.
+
+Use warm red, ivory, and antique gold colors.
+
+### EVENT 07 — DJ NIGHT
+
+Image concept:
+
+A luxurious Indian wedding DJ celebration with an illuminated dance floor, colorful stage lighting, beautiful decorations, guests celebrating, and a spectacular festive atmosphere.
+
+Use cinematic lighting while maintaining a premium royal appearance.
+
+### EVENT 08 — VAR NIKASI
+
+Image concept:
+
+A grand Indian groom's wedding procession with a traditionally decorated horse, royal groom attire, floral decorations, and a beautiful wedding baraat atmosphere.
+
+### EVENT 09 — SAMELA
+
+Image concept:
+
+A traditional Indian wedding welcome ceremony showing the groom's procession being welcomed by the bride's family, floral decorations, and traditional Indian attire.
+
+### EVENT 10 — SHUBH LAGNA
+
+Image concept:
+
+A grand traditional Indian wedding mandap with beautifully decorated pillars, red and ivory flowers, sacred fire, brass diyas, and luxurious royal wedding decorations.
+
+### EVENT 11 — ASHIRWAD SAMAROH
+
+Image concept:
+
+An elegant Indian wedding blessing ceremony with a beautifully decorated royal stage, floral arrangements, elegant seating, and a warm family celebration atmosphere.
+
+## C. IMAGE GENERATION QUALITY
+
+All 11 images must have consistent visual quality and artistic direction.
+
+Use:
+
+- Ultra-realistic 3D rendering.
+- Photorealistic Indian wedding photography style.
+- Cinematic professional lighting.
+- Realistic shadows and depth.
+- Detailed floral decorations.
+- Beautiful fabric and jewelry textures.
+- Natural perspective.
+- Premium royal Indian wedding atmosphere.
+
+Images must not look like:
+
+- Cartoon illustrations.
+- Flat vector graphics.
+- Children's artwork.
+- Simple clipart.
+- Generic icons.
+- Low-quality stock images.
+
+Every event must have a unique image.
+
+If possible, generate original visuals specifically for this website.
+
+Do not use a single collage containing all 11 functions. Each event needs its own individual image asset.
+
+Do not leave broken images or empty image spaces.
+
+If image generation is not available, use suitable properly licensed visuals and keep them replaceable.
+
+## D. EVENT CARD ANIMATIONS
+
+- Smooth image reveal when the card enters the screen.
+- Gentle 3D perspective movement.
+- Subtle image depth.
+- Natural shadows.
+- Elegant scroll-triggered animations.
+- Smooth transitions between cards.
+
+Avoid excessive animations.
+
+## E. RESPONSIVE EVENT LAYOUT
+
+Desktop:
+
+Display event cards in a balanced, elegant grid or visual timeline.
+
+Mobile:
+
+Display the cards vertically with large function photographs above the event details.
+
+Images must remain clear and properly cropped.
+
+---
+
+## EXACT EVENT DETAILS
+
+Keep all dates, days, times, names, and venue assignments exactly as provided below.
+
+### EVENT 01 — GANESH PUJAN
+
+Date: Thursday, 10 December 2026
+
+Time: 12:15 PM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 02 — MEHENDI
+
+Date: Friday, 11 December 2026
+
+Time: 1:30 PM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 03 — SAKDI RAKHI
+
+Date: Saturday, 12 December 2026
+
+Time: 10:00 AM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 04 — KARNIPATA HALDI
+
+Date: Sunday, 13 December 2026
+
+Time: 10:30 AM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 05 — BHAT
+
+Date: Sunday, 13 December 2026
+
+Time: 2:30 PM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Madhya Pradesh, India.
+
+### EVENT 06 — TILAK SAMAROH
+
+Date: Sunday, 13 December 2026
+
+Time: 6:00 PM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 07 — DJ NIGHT
+
+Date: Sunday, 13 December 2026
+
+Time: 8:00 PM onwards
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 08 — VAR NIKASI
+
+Date: Monday, 14 December 2026
+
+Time: 10:00 AM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 09 — SAMELA
+
+Date: Monday, 14 December 2026
+
+Time: 11:00 AM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 10 — SHUBH LAGNA
+
+Date: Monday, 14 December 2026
+
+Time: 2:30 PM
+
+Venue: Prahlad Homes
+
+Address: Janki Nagar, Khargone, Madhya Pradesh, India.
+
+### EVENT 11 — ASHIRWAD SAMAROH
+
+Date: Monday, 14 December 2026
+
+Time: 8:00 PM onwards
+
+Venue: Krishna Resort
+
+Address: Sanawad Road, Khargone, Madhya Pradesh, India.
+
+### IMPORTANT EVENT RULES
+
+- There are exactly 11 events.
+- Do not add extra events.
+- Do not remove any event.
+- Do not change event order.
+- Do not change any date or time.
+- Do not change venue assignments.
+- Preserve the supplied event names as written.
+- Make all details editable through a central configuration file.
+
+### Venue Buttons
+
+Every event card should include a small location icon or View Location button.
+
+Open the appropriate Google Maps search link using the venue name and address.
+
+Do not invent exact GPS coordinates.
+
+---
+
+## SECTION 08 — WITH BEST COMPLIMENTS FROM
+
+Create another beautiful realistic 3D royal hanging scroll section.
+
+### Design
+
+- Ivory parchment background.
+- Burgundy scroll.
+- Antique gold rods.
+- Metallic end caps.
+- Detailed paper texture.
+- Floral ornaments.
+- Realistic shadows.
+- Elegant traditional separators.
+
+The scroll should physically open or unroll when the visitor scrolls to it.
+
+### Heading
+
+**WITH BEST COMPLIMENTS FROM**
+
+Groom's Family:
+
+Mr. Rajesh Sharma & Family
+
+Bride's Family:
+
+Mr. Amit Verma & Family
+
+These are temporary fictional demo placeholders and must remain editable.
+
+Make the layout symmetrical and elegant.
+
+---
+
+## SECTION 09 — THINGS TO NOTE
+
+Create a separate realistic 3D royal scroll section.
+
+The scroll should match the family scroll but have its own decorative composition.
+
+### Heading
+
+**THINGS TO NOTE**
+
+Use an elegant unrolling animation.
+
+Include these editable guest-note messages:
+
+1. We look forward to celebrating this special occasion with you.
+2. Your presence and blessings will make our celebration even more memorable.
+3. Please refer to the event schedule for the respective function timings and venues.
+
+These are suggested demo messages and should be easy to edit or remove.
+
+Do not invent strict dress codes, travel arrangements, accommodation information, or other instructions that have not been provided.
+
+---
+
+## SECTION 10 — SOCIAL MEDIA AND LOCATION ICONS
+
+Create a beautiful decorative 3D icon section.
+
+Include:
+
+- Instagram icon.
+- Location icon.
+- Optional share invitation icon.
+
+### Instagram
+
+The Instagram icon should open the Instagram URL configured in the website.
+
+Use an editable placeholder URL.
+
+Do not invent an Instagram account for Aman or Nitu.
+
+### Location
+
+The location icon should open the relevant Google Maps search.
+
+The main wedding venue should be Krishna Resort for Ashirwad Samaroh.
+
+For other event locations, use Prahlad Homes.
+
+All links must work on mobile and desktop.
+
+---
+
+## SECTION 11 — YOUR PRESENCE MEANS THE WORLD TO US
+
+Create a beautiful emotional cinematic 3D closing invitation scene.
+
+### Visual Design
+
+Use a royal sunset environment with:
+
+- Detailed 3D palace architecture.
+- Beautiful garden.
+- Decorative water pool.
+- Grand entrance arch.
+- Warm sunset sky.
+- Traditional floral elements.
+- Soft golden lighting.
+- Realistic water reflections.
+- Atmospheric depth.
+- Cinematic camera movement.
+
+### Main Text
+
+**YOUR PRESENCE MEANS THE WORLD TO US**
+
+Add:
+
+"We would be delighted to have you with us as we begin this beautiful journey together. Your presence and blessings will make our celebration truly special."
+
+Keep the text elegant, centered, and beautifully spaced.
+
+This should feel like the final scene of a premium wedding invitation film.
+
+---
+
+## SECTION 12 — FINAL THANK-YOU FOOTER
+
+IMPORTANT: There must be NO RSVP section.
+
+After "Your Presence Means the World to Us", transition directly into the final Thank You footer.
+
+### Design
+
+- Ivory background.
+- Burgundy decorative elements.
+- Fine gold separators.
+- Small floral ornaments.
+- Elegant typography.
+- Subtle 3D depth.
+
+### Text
+
+**THANK YOU**
+
+"Your presence and blessings mean a lot to us."
+
+At the bottom:
+
+**Crafted with your love by SomayDesign**
+
+Use a subtle SomayDesign brand treatment.
+
+Do not make the branding larger than the couple's wedding details.
+
+### RSVP REMOVAL RULE
+
+Completely remove:
+
+- RSVP heading.
+- Guest name form.
+- Mobile number form.
+- Attendance selection.
+- Yes / Maybe / No options.
+- Message for couple input.
+- Send RSVP button.
+- RSVP success messages.
+- RSVP backend functionality.
+- Any unused RSVP-related code.
+
+Do not add RSVP again in any section.
+
+Do not leave blank space where RSVP previously existed.
+
+---
+
+# 4. ANIMATION AND INTERACTION REQUIREMENTS
+
+Animations are a major part of this project.
+
+Do not make the website static.
+
+Implement smooth and polished animations for:
+
+1. Opening invitation card.
+2. 3D Tap to Open interaction.
+3. Royal couple name reveal.
+4. Palace camera movement.
+5. Family scroll unrolling.
+6. Date reveal.
+7. Elephant flower-petal animation.
+8. Royal scene transitions.
+9. Hanging photo frame swinging.
+10. Gallery swipe interaction.
+11. Individual wedding event image reveal.
+12. Event card 3D entrance.
+13. Family scroll reveal.
+14. Things to Note scroll reveal.
+15. Social icon interactions.
+16. Sunset closing scene.
+17. Thank-you footer transition.
+
+### Animation Style
+
+Use natural, elegant, cinematic movement.
+
+Avoid:
+
+- Excessive bouncing.
+- Fast flashing effects.
+- Unnecessary spinning.
+- Random floating elements.
+- Overly aggressive transitions.
+- Animations that make the website difficult to read.
+
+Use Framer Motion or GSAP where appropriate.
+
+Use scroll-triggered animations carefully.
+
+---
+
+# 5. MUSIC AND SOUND
+
+Prepare the website to support optional background music.
+
+Requirements:
+
+- Do not autoplay sound before user interaction.
+- Start music only after the visitor taps the opening invitation or enables the music control.
+- Add a small music on/off button.
+- Keep music optional.
+- Do not use copyrighted music without permission.
+- Use a replaceable audio file placeholder.
+
+---
+
+# 6. TECHNICAL DEVELOPMENT REQUIREMENTS
+
+Build this as a complete production-quality web project.
+
+### Recommended Technology
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Three.js or React Three Fiber for selected 3D environments and objects.
+- Framer Motion or GSAP.
+- Lucide icons where appropriate.
+
+Use clean and reusable components.
+
+### Suggested Components
+
+Create separate components for:
+
+- OpeningInvitation
+- CoupleIntroduction
+- FamilyScroll
+- DateReveal
+- RoyalVenueScene
+- PhotoGallery
+- EventTimeline
+- EventCard
+- EventImage
+- BestCompliments
+- ThingsToNote
+- SocialLinks
+- ClosingInvitation
+- ThankYouFooter
+
+Do not create an RSVP component.
+
+### Central Configuration
+
+Create one central wedding configuration file containing:
+
+- Couple names.
+- Wedding date.
+- Parents' names.
+- Venue details.
+- Event names.
+- Event dates.
+- Event times.
+- Event locations.
+- Individual event image paths.
+- Gallery images.
+- Instagram URL.
+- Guest notes.
+- Music file path.
+
+I should be able to replace the wedding details and photographs in one place without searching through multiple components.
+
+### Event Images Configuration
+
+Each of the 11 events must have a separate image path in the central configuration.
+
+For example:
+
+- Ganesh Pujan → Ganesh Pujan image.
+- Mehendi → Mehendi image.
+- Sakdi Rakhi → Sakdi Rakhi image.
+- Karnipata Haldi → Haldi image.
+- Bhat → Bhat image.
+- Tilak Samaroh → Tilak image.
+- DJ Night → DJ Night image.
+- Var Nikasi → Var Nikasi image.
+- Samela → Samela image.
+- Shubh Lagna → Wedding mandap image.
+- Ashirwad Samaroh → Ashirwad ceremony image.
+
+Do not use one common image for every event.
+
+### Mobile-First Design
+
+The website will primarily be opened by guests on mobile phones through WhatsApp or a shared link.
+
+Therefore:
+
+- Design mobile-first.
+- Support iPhone and Android.
+- Ensure the invitation card fits the screen.
+- Ensure scrolls do not overflow horizontally.
+- Make buttons easy to tap.
+- Make gallery swiping smooth.
+- Make all 3D images clearly visible.
+- Ensure event photographs fit properly.
+- Keep text readable.
+- Avoid desktop-only interactions.
+
+Also optimize for tablets and desktop screens.
+
+### Performance
+
+- Optimize all images.
+- Use WebP or AVIF where appropriate.
+- Lazy-load lower-page images.
+- Avoid unnecessarily large background videos.
+- Optimize 3D models and textures.
+- Use efficient animation techniques.
+- Prevent layout shifts.
+- Keep scrolling smooth.
+- Add loading states where needed.
+- Provide optimized mobile fallbacks for heavy 3D scenes.
+
+### Accessibility
+
+- Use semantic HTML.
+- Ensure sufficient color contrast.
+- Support keyboard navigation.
+- Provide visible focus states.
+- Respect reduced-motion preferences.
+
+---
+
+# 7. VISUAL ACCURACY — IMPORTANT
+
+The uploaded screen recording is the primary visual reference.
+
+Pay particular attention to:
+
+- Burgundy and ivory color combination.
+- Opening invitation card proportions.
+- Ornamental floral decorations.
+- Royal scroll design.
+- Gold cylindrical scroll rods.
+- Parchment background.
+- Date reveal composition.
+- Elephants on either side of the date.
+- Hanging photo frames.
+- Burgundy event background.
+- Decorative ivory event cards.
+- Royal palace and sunset scenes.
+- The overall scrolling and transition experience.
+
+Additionally, the updated version must have a much richer 3D appearance.
+
+Do not simply add shadows to 2D elements and call them 3D.
+
+Use actual dimensional artwork, realistic materials, depth, perspective, lighting, and physical-looking objects.
+
+### Wedding Function Image Accuracy
+
+Every event image must directly match its respective function.
+
+For example:
+
+- Mehendi must show Mehendi-related visuals.
+- Haldi must show Haldi-related visuals.
+- DJ Night must show a DJ celebration.
+- Shubh Lagna must show a wedding mandap.
+- Ganesh Pujan must show Ganesh Pujan.
+
+Do not use the same palace image for every event.
+
+The event gallery should tell a visual story of the wedding celebrations.
+
+---
+
+# 8. ASSETS AND IMAGE GENERATION
+
+Use high-quality original 3D visual assets matching the Indian royal wedding aesthetic.
+
+Required assets:
+
+- Ganesh illustration.
+- Royal floral ornaments.
+- Burgundy and ivory invitation card textures.
+- Hanging scroll artwork.
+- Royal elephants.
+- Indian palace architecture.
+- Wedding mandap.
+- Decorative garden and pool.
+- Individual Mehendi visual.
+- Individual Sakdi Rakhi visual.
+- Individual Haldi visual.
+- Individual Bhat visual.
+- Individual Tilak visual.
+- Individual DJ Night visual.
+- Individual Var Nikasi visual.
+- Individual Samela visual.
+- Individual Shubh Lagna visual.
+- Individual Ashirwad Samaroh visual.
+- Royal photo frame design.
+- Sunset palace scene.
+
+Do not use random unrelated stock images.
+
+Do not use the original reference website's proprietary assets or branding without authorization.
+
+Create or use original replacement artwork that matches the reference's style, composition, and placement.
+
+All 11 event images must be separate files and replaceable.
+
+If an image is missing, use a visually appropriate designed placeholder rather than leaving broken images or empty spaces.
+
+---
+
+# 9. FINAL QUALITY CHECK
+
+Before considering the project complete, test the entire website.
+
+### Visual Testing
+
+- Opening card looks correct and realistic.
+- Burgundy and ivory theme is consistent.
+- Website has genuine 3D depth.
+- All scrolls look realistic.
+- Date reveal works.
+- Elephants and flower petals animate correctly.
+- Photo frames swing.
+- Gallery swipe works.
+- All 11 event cards have their own relevant photograph.
+- Event photographs have consistent quality.
+- Royal closing scene looks premium.
+- Thank-you footer is styled correctly.
+- No RSVP section exists.
+
+### Content Testing
+
+Verify:
+
+- Groom name: Aman.
+- Bride name: Nitu.
+- Wedding date: 14 December 2026.
+- Exactly 11 events.
+- Correct event names.
+- Correct dates.
+- Correct times.
+- Correct venue assignments.
+- Correct family details.
+- English language throughout.
+
+### Functional Testing
+
+- Tap to Open works.
+- Scroll animations work.
+- Date reveal button works.
+- Gallery navigation works.
+- Location links open correctly.
+- Instagram link is configurable.
+- Music control works if audio is configured.
+- Event photographs load correctly.
+- No broken buttons.
+- No horizontal overflow on mobile.
+- No RSVP functionality or section remains.
+
+---
+
+# 10. HOW I WANT YOU TO WORK
+
+I do not want just a plan, explanation, or design description.
+
+I want you to actually build and update the complete website in the existing project.
+
+Please follow this workflow:
+
+**STEP 1:** Study the supplied reference website and uploaded screen recording carefully.
+
+**STEP 2:** Understand the complete design and animation sequence.
+
+**STEP 3:** Build the complete 3D website structure and required original visual assets.
+
+**STEP 4:** Implement every section in the correct order.
+
+**STEP 5:** Create separate realistic 3D photographs for all 11 wedding functions and integrate them into their respective event cards.
+
+**STEP 6:** Implement all animations and interactions.
+
+**STEP 7:** Add all wedding information accurately.
+
+**STEP 8:** Remove RSVP completely.
+
+**STEP 9:** Make the entire website responsive and optimize performance.
+
+**STEP 10:** Test the complete experience from opening card to final thank-you section.
+
+**STEP 11:** Show me the complete working live preview or runnable project.
+
+Do not stop after creating only the first section.
+
+Do not ask me to write code or manually build individual sections.
+
+If something is missing, use a sensible editable placeholder and continue building. Ask me only when a missing detail is essential.
+
+---
+
+# FINAL EXPECTATION
+
+The final result should feel like a premium luxury 3D Indian royal digital wedding invitation — not a normal 2D website.
+
+The website journey must be:
+
+**Opening Invitation Card → Royal Couple Introduction → Family Scrolls → Wedding Date Reveal → Royal Wedding Scene → Swinging Photo Gallery → 11 Wedding Function Cards with Individual 3D Photographs → Best Compliments → Things to Note → Social Media and Location Icons → Your Presence Means the World to Us → Final Thank You Footer.**
+
+The reference recording defines the visual direction.
+
+The wedding information above defines the actual content.
+
+The 3D design requirements define the visual quality.
+
+The 11 individual function photographs are mandatory.
+
+SomayDesign is the creator branding.
+
+**Build the complete experience with attention to every visual, animation, image, transition, and content detail.**

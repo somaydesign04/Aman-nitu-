@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --royal-burgundy: #5B1025;
+    --royal-wine: #3A0718;
+    --royal-ivory: #F7EEDC;
+    --royal-parchment: #EFE2C6;
+    --royal-gold: #C69A45;
+    --royal-gold-light: #E8D19A;
+    --royal-gold-dark: #8C621F;
+    --royal-pink: #D98D9B;
+    --royal-sage: #71845B;
+  }
+
+  html {
+    font-family: 'Lora', Georgia, serif;
+    overflow-x: hidden;
+    background-color: #3A0718;
+  }
+
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Serif Devanagari', 'Lora', serif;
+}
+
+/* Realistic Metallic Antique Gold Text */
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #9A6D22 0%,
+    #D6AE5A 22%,
+    #FBF0CC 46%,
+    #C69A45 68%,
+    #875B19 88%,
+    #E2C58B 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(42, 10, 18, 0.35));
+}
+
+.text-gold-metallic-light {
+  background: linear-gradient(
+    135deg,
+    #D4AE5E 0%,
+    #FFF4D2 38%,
+    #E2C58B 62%,
+    #FFF7DE 82%,
+    #B98B35 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(32, 4, 12, 0.55));
+}
+
+/* Textured Handmade Ivory Paper Surface */
+.parchment-surface {
+  background-color: #F7EEDC;
+  background-image:
+    radial-gradient(ellipse at 20% 15%, rgba(255, 252, 244, 0.72) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 82%, rgba(210, 186, 140, 0.28) 0%, transparent 58%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(139, 98, 42, 0.018) 0px,
+      rgba(139, 98, 42, 0.018) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(139, 98, 42, 0.014) 0px,
+      rgba(139, 98, 42, 0.014) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+}
+
+/* Deep Royal Burgundy Velvet Surface */
+.velvet-burgundy {
+  background-color: #4A0B1E;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(126, 28, 56, 0.58) 0%, transparent 62%),
+    radial-gradient(ellipse at 50% 100%, rgba(36, 4, 14, 0.85) 0%, transparent 68%),
+    radial-gradient(circle at 20% 50%, rgba(91, 16, 37, 0.45) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(91, 16, 37, 0.45) 0%, transparent 50%);
+}
+
+/* Subtle Royal Damask Pattern Overlay */
+.damask-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C69A45' stroke-opacity='0.11' stroke-width='0.8'%3E%3Cpath d='M40 6 C46 18 56 26 74 40 C56 54 46 62 40 74 C34 62 24 54 6 40 C24 26 34 18 40 6 Z'/%3E%3Cpath d='M40 18 C44 26 52 32 62 40 C52 48 44 54 40 62 C36 54 28 48 18 40 C28 32 36 26 40 18 Z'/%3E%3Ccircle cx='40' cy='40' r='3.5' fill='%23C69A45' fill-opacity='0.09'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='80' cy='0' r='4'/%3E%3Ccircle cx='0' cy='80' r='4'/%3E%3Ccircle cx='80' cy='80' r='4'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Subtle Ivory Floral Wallpaper Pattern */
+.ivory-damask {
+  background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B88C3E' stroke-opacity='0.14' stroke-width='0.9'%3E%3Cpath d='M48 12 Q58 28 76 48 Q58 68 48 84 Q38 68 20 48 Q38 28 48 12 Z'/%3E%3Cpath d='M48 26 Q54 36 64 48 Q54 60 48 70 Q42 60 32 48 Q42 36 48 26 Z'/%3E%3Ccircle cx='48' cy='48' r='2.5' fill='%23B88C3E' fill-opacity='0.16'/%3E%3Cpath d='M0 48 Q12 40 16 48 Q12 56 0 48 Z'/%3E%3Cpath d='M96 48 Q84 40 80 48 Q84 56 96 48 Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Rich Seamless Traditional Indian Antique-Gold Floral Damask on Warm Ivory */
+.directions-floral-damask {
+  background-color: #EDE1C9;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(252, 245, 230, 0.22) 0%, rgba(235, 220, 192, 0.14) 68%, rgba(214, 192, 152, 0.24) 100%),
+    url('/assets/aistudio/___21__03f62f4b.jpeg');
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 460px auto;
+  background-position: center center, center top;
+}
+
+/* 3D Raised Embossed Card Edge & Realism */
+.royal-card-3d {
+  box-shadow:
+    0 24px 54px -14px rgba(24, 3, 9, 0.72),
+    0 10px 24px -8px rgba(24, 3, 9, 0.55),
+    0 3px 0 0 #D8C49B,
+    0 6px 0 0 #B59557,
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -2px 8px rgba(139, 98, 32, 0.14);
+}
+
+.royal-event-card-3d {
+  box-shadow:
+    0 26px 48px -16px rgba(18, 2, 8, 0.78),
+    0 8px 18px -6px rgba(18, 2, 8, 0.52),
+    0 4px 0 0 #D3BE92,
+    0 7px 0 0 #8E6421,
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 0 28px rgba(198, 154, 69, 0.12);
+}
+
+/* Realistic Cylindrical Metallic Gold Rod */
+.gold-rod-3d {
+  background: linear-gradient(
+    180deg,
+    #6B4712 0%,
+    #C69A45 18%,
+    #FFF3C4 36%,
+    #E6C67D 52%,
+    #9C7024 76%,
+    #52340B 100%
+  );
+  box-shadow:
+    0 10px 18px -4px rgba(34, 12, 8, 0.45),
+    0 3px 6px rgba(34, 12, 8, 0.28),
+    inset 0 1px 1px rgba(255, 252, 232, 0.85);
+}
+
+/* Deep Royal Burgundy (#57001F) Textured Scroll Parchment with Repeating Gold Floral Motifs */
+.royal-scroll-burgundy {
+  background-color: #57001F;
+  background-image:
+    radial-gradient(ellipse at 50% 18%, rgba(138, 18, 60, 0.42) 0%, transparent 62%),
+    radial-gradient(ellipse at 50% 88%, rgba(36, 0, 12, 0.56) 0%, transparent 65%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(245, 223, 159, 0.022) 0px,
+      rgba(245, 223, 159, 0.022) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(245, 223, 159, 0.018) 0px,
+      rgba(245, 223, 159, 0.018) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E2C58B' stroke-opacity='0.12' stroke-width='0.75'%3E%3Cpath d='M36 8 C41 18 49 24 64 36 C49 48 41 54 36 64 C31 54 23 48 8 36 C23 24 31 18 36 8 Z'/%3E%3Cpath d='M36 21 C39 27 45 31 51 36 C45 41 39 45 36 51 C33 45 27 41 21 36 C27 31 33 27 36 21 Z'/%3E%3Ccircle cx='36' cy='36' r='2.4' fill='%23E2C58B' fill-opacity='0.14'/%3E%3Ccircle cx='0' cy='0' r='3'/%3E%3Ccircle cx='72' cy='0' r='3'/%3E%3Ccircle cx='0' cy='72' r='3'/%3E%3Ccircle cx='72' cy='72' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Thick 3D Royal Burgundy Cylindrical Scroll Roller with Warm Specular Highlight */
+.burgundy-roller-3d {
+  background: linear-gradient(
+    180deg,
+    #2B000F 0%,
+    #6B072A 18%,
+    #9C214A 35%,
+    #670426 54%,
+    #450018 78%,
+    #22000B 100%
+  );
+  box-shadow:
+    0 12px 22px -4px rgba(24, 0, 8, 0.62),
+    0 4px 8px rgba(24, 0, 8, 0.4),
+    inset 0 1px 1px rgba(247, 224, 158, 0.42),
+    inset 0 -2px 4px rgba(18, 0, 6, 0.72);
+}
+
+/* Embossed Gold Royal Button */
+.royal-btn-burgundy {
+  background: linear-gradient(180deg, #6E1530 0%, #520D22 55%, #3B0717 100%);
+  border: 1.5px solid #D8B56A;
+  box-shadow:
+    0 10px 22px -6px rgba(42, 6, 16, 0.65),
+    0 2px 0 0 #8E6421,
+    inset 0 1px 0 rgba(248, 224, 166, 0.45),
+    inset 0 -2px 6px rgba(24, 2, 8, 0.55);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.royal-btn-burgundy:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 28px -6px rgba(42, 6, 16, 0.72),
+    0 3px 0 0 #9E732A,
+    inset 0 1px 0 rgba(255, 238, 188, 0.65);
+}
+
+.royal-btn-burgundy:active {
+  transform: translateY(1px);
+}
+
+/* Glass reflection sheen for 3D photo frames */
+.frame-glass-sheen {
+  background: linear-gradient(
+    122deg,
+    rgba(255, 255, 255, 0.26) 0%,
+    rgba(255, 255, 255, 0.08) 28%,
+    rgba(255, 255, 255, 0) 46%,
+    rgba(255, 245, 220, 0.09) 74%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+/* Perspective helpers */
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Slow cinematic subtle Ken Burns motion */
+@keyframes royalSlowPan {
+  0% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-1.2%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+}
+
+.animate-royal-pan {
+  animation: royalSlowPan 26s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-royal-pan {
+    animation: none;
+  }
+}

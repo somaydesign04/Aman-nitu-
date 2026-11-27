@@ -1,0 +1,6 @@
+{
+  "name": "Aman & Nitu — Royal 3D Wedding Invitation",
+  "description": "A luxury 3D Indian royal wedding invitation for Aman & Nitu on 14 December 2026 in Khargone, Madhya Pradesh. Crafted by SomayDesign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
